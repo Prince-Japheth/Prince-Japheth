@@ -1,0 +1,34 @@
+<svg width="450" height="193" viewBox="0 0 450 193" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages by Commits">
+  <defs>
+    <clipPath id="progress-clip">
+      <rect x="25" y="54" width="400" height="8" rx="4"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" rx="12" width="449" height="192" fill="#161616" stroke="#2B2B30"/>
+  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages (by Commits)</text>
+  <rect x="25" y="54" width="400" height="8" rx="4" fill="#2B2B30"/>
+  <g clip-path="url(#progress-clip)">
+    <rect x="25.00" y="54" width="128.87" height="8" fill="#3178C6"/>
+    <rect x="153.87" y="54" width="122.97" height="8" fill="#000080"/>
+    <rect x="276.84" y="54" width="80.27" height="8" fill="#4F5D95"/>
+    <rect x="357.11" y="54" width="61.83" height="8" fill="#F1E05A"/>
+    <rect x="418.94" y="54" width="3.42" height="8" fill="#3572A5"/>
+    <rect x="422.36" y="54" width="1.49" height="8" fill="#A97BFF"/>
+    <rect x="423.85" y="54" width="1.15" height="8" fill="#F05138"/>
+  </g>
+  <circle cx="30" cy="80" r="4.5" fill="#3178C6"/>
+  <text x="41" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">TypeScript <tspan fill="#9CA3AF" font-weight="400">32.2%</tspan></text>
+  <circle cx="237" cy="80" r="4.5" fill="#000080"/>
+  <text x="248" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Lua <tspan fill="#9CA3AF" font-weight="400">30.7%</tspan></text>
+  <circle cx="30" cy="102" r="4.5" fill="#4F5D95"/>
+  <text x="41" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">PHP <tspan fill="#9CA3AF" font-weight="400">20.1%</tspan></text>
+  <circle cx="237" cy="102" r="4.5" fill="#F1E05A"/>
+  <text x="248" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">JavaScript <tspan fill="#9CA3AF" font-weight="400">15.5%</tspan></text>
+  <circle cx="30" cy="124" r="4.5" fill="#3572A5"/>
+  <text x="41" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Python <tspan fill="#9CA3AF" font-weight="400">0.9%</tspan></text>
+  <circle cx="237" cy="124" r="4.5" fill="#A97BFF"/>
+  <text x="248" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Kotlin <tspan fill="#9CA3AF" font-weight="400">0.4%</tspan></text>
+  <circle cx="30" cy="146" r="4.5" fill="#F05138"/>
+  <text x="41" y="150" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Swift <tspan fill="#9CA3AF" font-weight="400">0.3%</tspan></text>
+  <text x="25" y="177" fill="#6E7681" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Based on 80 recent commits • Dec 2026</text>
+</svg>
