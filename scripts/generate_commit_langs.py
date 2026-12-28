@@ -19,8 +19,8 @@ from pathlib import Path
 USERNAME = os.environ.get("GH_USERNAME", "Prince-Japheth")
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 OUT_PATH = Path(os.environ.get("OUT_PATH", "assets/top-langs-commits.svg"))
-MAX_REPOS = int(os.environ.get("MAX_REPOS", "12"))
-MAX_COMMITS_PER_REPO = int(os.environ.get("MAX_COMMITS_PER_REPO", "10"))
+MAX_REPOS = int(os.environ.get("MAX_REPOS", "15"))
+MAX_COMMITS_PER_REPO = int(os.environ.get("MAX_COMMITS_PER_REPO", "40"))
 MAX_LANGS = 8
 
 # Map file extensions to canonical language names (HTML/CSS intentionally excluded).
