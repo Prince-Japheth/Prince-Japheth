@@ -20,6 +20,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install rsvg-convert
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-dejavu-core
+
       - name: Generate commit-based languages SVG
         env:
           GH_USERNAME: Prince-Japheth
@@ -28,13 +31,19 @@ jobs:
           OUT_PATH: assets/top-langs-commits.svg
         run: python3 scripts/generate_commit_langs.py
 
-      - name: Commit updated SVG if changed
+      - name: Render 1200x630 OG PNG
         run: |
-          if [ -n "$(git status --porcelain assets/top-langs-commits.svg)" ]; then
+          mkdir -p docs
+          SVG_IN=assets/top-langs-commits.svg SVG_OUT=/tmp/top-langs-og.svg python3 scripts/render_og_svg.py
+          rsvg-convert -w 1200 -h 630 /tmp/top-langs-og.svg -o docs/top-langs-commits.png
+
+      - name: Commit updated SVG and OG PNG if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/top-langs-commits.svg docs/top-langs-commits.png)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/top-langs-commits.svg
-            git commit -m "chore: update commit-based top languages SVG"
+            git add assets/top-langs-commits.svg docs/top-langs-commits.png
+            git commit -m "chore: update commit-based top languages SVG and OG PNG"
             git push
           else
             echo "No changes to commit."
