@@ -130,7 +130,9 @@ def detect_language(filename: str) -> str | None:
 
 
 def collect_commit_lines() -> tuple[Counter[str], int]:
-    # Use /user/repos when authenticated to include private repos owned by USERNAME.
+    repos = None
+    # Use /user/repos when a user PAT is supplied (includes private repos).
+    # Default Actions github.token lacks /user scope (returns 403), so fall back to /users/{USERNAME}/repos.
     if TOKEN:
         repos_url = (
             "https://api.github.com/user/repos?"
@@ -138,13 +140,13 @@ def collect_commit_lines() -> tuple[Counter[str], int]:
                 {"per_page": 100, "sort": "pushed", "affiliation": "owner,collaborator"}
             )
         )
-    else:
-        repos_url = (
+        repos = api_get(repos_url)
+    if not isinstance(repos, list) or not repos:
+        public_repos_url = (
             f"https://api.github.com/users/{urllib.parse.quote(USERNAME)}/repos?"
             + urllib.parse.urlencode({"per_page": 100, "sort": "pushed", "type": "owner"})
         )
-
-    repos = api_get(repos_url)
+        repos = api_get(public_repos_url)
     if not isinstance(repos, list):
         return Counter(), 0
 
@@ -277,6 +279,9 @@ def render_svg(lang_lines: Counter[str], commits_scanned: int) -> str:
 
 def main() -> int:
     lang_lines, commits_scanned = collect_commit_lines()
+    if commits_scanned == 0 and OUT_PATH.exists():
+        print(f"WARN: 0 commits fetched; preserving existing {OUT_PATH}", file=sys.stderr)
+        return 0
     svg = render_svg(lang_lines, commits_scanned)
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(svg, encoding="utf-8")
