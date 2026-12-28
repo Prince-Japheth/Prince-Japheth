@@ -214,7 +214,7 @@ def render_svg(lang_lines: Counter[str], commits_scanned: int) -> str:
     if not top or total == 0:
         return f"""<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Commit Languages">
   <rect x="0.5" y="0.5" rx="12" width="{width - 1}" height="{height - 1}" fill="#161616" stroke="#2B2B30"/>
-  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages (by Commits)</text>
+  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages</text>
   <text x="25" y="102" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13">No commit data available yet.</text>
 </svg>
 """
@@ -264,7 +264,7 @@ def render_svg(lang_lines: Counter[str], commits_scanned: int) -> str:
     </clipPath>
   </defs>
   <rect x="0.5" y="0.5" rx="12" width="{width - 1}" height="{height - 1}" fill="#161616" stroke="#2B2B30"/>
-  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages (by Commits)</text>
+  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages</text>
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4" fill="#2B2B30"/>
   <g clip-path="url(#progress-clip)">
 {chr(10).join(segments)}

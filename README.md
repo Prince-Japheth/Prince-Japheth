@@ -133,7 +133,7 @@ I'm **Japheth Oluwatimileyin Jerry**, a **Full-Stack & Application Security Engi
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=Prince-Japheth&show_icons=true&card_width=450&count_private=true&include_all_commits=true&custom_title=Public%20GitHub%20Stats&bg_color=161616&title_color=F1B158&icon_color=F1B158&text_color=FAF7F6&border_color=2B2B30&border_radius=12" width="410" height="176" alt="Public GitHub Stats" />
-  <img src="assets/top-langs-commits.svg" width="410" height="176" alt="Top Languages (by Commits)" />
+  <img src="assets/top-langs-commits.svg" width="410" height="176" alt="Top Languages" />
 </p>
 
 <p align="center">

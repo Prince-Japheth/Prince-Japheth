@@ -5,7 +5,7 @@
     </clipPath>
   </defs>
   <rect x="0.5" y="0.5" rx="12" width="449" height="192" fill="#161616" stroke="#2B2B30"/>
-  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages (by Commits)</text>
+  <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages</text>
   <rect x="25" y="54" width="400" height="8" rx="4" fill="#2B2B30"/>
   <g clip-path="url(#progress-clip)">
     <rect x="25.00" y="54" width="128.87" height="8" fill="#3178C6"/>
