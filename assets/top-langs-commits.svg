@@ -8,27 +8,27 @@
   <text x="25" y="36" fill="#F1B158" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" font-weight="600">Top Languages</text>
   <rect x="25" y="54" width="400" height="8" rx="4" fill="#2B2B30"/>
   <g clip-path="url(#progress-clip)">
-    <rect x="25.00" y="54" width="151.11" height="8" fill="#3178C6"/>
-    <rect x="176.11" y="54" width="95.56" height="8" fill="#A97BFF"/>
-    <rect x="271.67" y="54" width="62.22" height="8" fill="#F05138"/>
-    <rect x="333.89" y="54" width="42.22" height="8" fill="#F1E05A"/>
-    <rect x="376.11" y="54" width="24.44" height="8" fill="#89E051"/>
-    <rect x="400.56" y="54" width="13.33" height="8" fill="#000080"/>
-    <rect x="413.89" y="54" width="11.11" height="8" fill="#3572A5"/>
+    <rect x="25.00" y="54" width="142.41" height="8" fill="#3178C6"/>
+    <rect x="167.41" y="54" width="98.43" height="8" fill="#A97BFF"/>
+    <rect x="265.84" y="54" width="83.77" height="8" fill="#F05138"/>
+    <rect x="349.61" y="54" width="39.79" height="8" fill="#F1E05A"/>
+    <rect x="389.40" y="54" width="12.57" height="8" fill="#000080"/>
+    <rect x="401.96" y="54" width="12.57" height="8" fill="#89E051"/>
+    <rect x="414.53" y="54" width="10.47" height="8" fill="#3572A5"/>
   </g>
   <circle cx="30" cy="80" r="4.5" fill="#3178C6"/>
-  <text x="41" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">TypeScript <tspan fill="#9CA3AF" font-weight="400">37.8%</tspan></text>
+  <text x="41" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">TypeScript <tspan fill="#9CA3AF" font-weight="400">35.6%</tspan></text>
   <circle cx="237" cy="80" r="4.5" fill="#A97BFF"/>
-  <text x="248" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Kotlin <tspan fill="#9CA3AF" font-weight="400">23.9%</tspan></text>
+  <text x="248" y="84" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Kotlin <tspan fill="#9CA3AF" font-weight="400">24.6%</tspan></text>
   <circle cx="30" cy="102" r="4.5" fill="#F05138"/>
-  <text x="41" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Swift <tspan fill="#9CA3AF" font-weight="400">15.6%</tspan></text>
+  <text x="41" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Swift <tspan fill="#9CA3AF" font-weight="400">20.9%</tspan></text>
   <circle cx="237" cy="102" r="4.5" fill="#F1E05A"/>
-  <text x="248" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">JavaScript <tspan fill="#9CA3AF" font-weight="400">10.6%</tspan></text>
-  <circle cx="30" cy="124" r="4.5" fill="#89E051"/>
-  <text x="41" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Shell <tspan fill="#9CA3AF" font-weight="400">6.1%</tspan></text>
-  <circle cx="237" cy="124" r="4.5" fill="#000080"/>
-  <text x="248" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Lua <tspan fill="#9CA3AF" font-weight="400">3.3%</tspan></text>
+  <text x="248" y="106" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">JavaScript <tspan fill="#9CA3AF" font-weight="400">9.9%</tspan></text>
+  <circle cx="30" cy="124" r="4.5" fill="#000080"/>
+  <text x="41" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Lua <tspan fill="#9CA3AF" font-weight="400">3.1%</tspan></text>
+  <circle cx="237" cy="124" r="4.5" fill="#89E051"/>
+  <text x="248" y="128" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Shell <tspan fill="#9CA3AF" font-weight="400">3.1%</tspan></text>
   <circle cx="30" cy="146" r="4.5" fill="#3572A5"/>
-  <text x="41" y="150" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Python <tspan fill="#9CA3AF" font-weight="400">2.8%</tspan></text>
+  <text x="41" y="150" fill="#FAF7F6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Python <tspan fill="#9CA3AF" font-weight="400">2.6%</tspan></text>
   <text x="25" y="177" fill="#6E7681" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Based on 333 recent commits • Dec 2026</text>
 </svg>
