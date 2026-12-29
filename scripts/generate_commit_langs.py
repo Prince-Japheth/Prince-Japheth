@@ -20,8 +20,8 @@ from pathlib import Path
 USERNAME = os.environ.get("GH_USERNAME", "Prince-Japheth")
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 OUT_PATH = Path(os.environ.get("OUT_PATH", "assets/top-langs-commits.svg"))
-MAX_REPOS = int(os.environ.get("MAX_REPOS", "25"))
-MAX_COMMITS_PER_REPO = int(os.environ.get("MAX_COMMITS_PER_REPO", "40"))
+MAX_REPOS = int(os.environ.get("MAX_REPOS", "100"))
+MAX_COMMITS_PER_REPO = int(os.environ.get("MAX_COMMITS_PER_REPO", "25"))
 MAX_LANGS = 8
 
 # Map file extensions to canonical language names (HTML/CSS intentionally excluded).
@@ -195,15 +195,12 @@ def collect_commit_lines() -> tuple[Counter[str], int]:
             if not isinstance(files, list):
                 continue
             commits_scanned += 1
-            touched_langs: set[str] = set()
             for f in files:
                 if not isinstance(f, dict):
                     continue
                 lang = detect_language(f.get("filename", ""))
                 if not lang:
                     continue
-                touched_langs.add(lang)
-            for lang in touched_langs:
                 lang_lines[lang] += 1
 
     return lang_lines, commits_scanned
@@ -290,7 +287,7 @@ def main() -> int:
     total = sum(lang_lines.values())
     for lang, count in lang_lines.most_common(MAX_LANGS):
         pct = (count / total * 100.0) if total else 0.0
-        print(f"  {lang:<12} {pct:5.1f}% ({count} commits)")
+        print(f"  {lang:<12} {pct:5.1f}% ({count} files)")
     return 0
 
 
